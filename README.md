@@ -9,11 +9,12 @@ featured/
 ├── <a href="https://github.com/ChrisDT207/ERP-System">erp-system</a>            C#    Stock, purchasing, sales and finance
 ├── <a href="https://github.com/ChrisDT207/Project-Management-and-Team-Collaboration-Platform">teamboard</a>             C#    Kanban that warns before deadlines slip
 ├── <a href="https://github.com/ChrisDT207/minecraft-server-hoster">mc-forgedesk</a>          TS    Minecraft hosting, no port forwarding
+├── <a href="https://github.com/ChrisDT207/script-storage">script-runner</a>         C#    Stores and runs your scripts in a click
 ├── <a href="https://github.com/ChrisDT207/file-anomaly-scanner">file-anomaly-scanner</a>  C#    Finds disguised and suspicious files
 └── <a href="https://github.com/ChrisDT207/fruit-fly-project">fruit-fly-plinko</a>      JS    A fly brain that gambles forever
 </pre>
 
-**[See all 29 projects →](https://github.com/ChrisDT207/Projects)**
+**[See all 30 projects →](https://github.com/ChrisDT207/Projects)**
 
 ### `~$ cat stack.txt`
 
